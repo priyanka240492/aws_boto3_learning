@@ -6,6 +6,7 @@ s3 = boto3.client('s3',
                   aws_access_key_id='DUMMY_ACCESS_KEY_ID',
                   aws_secret_access_key='DUMMY_SECRET_ACCESS_KEY')
 
+# List existing S3 buckets
 response = s3.list_buckets()
 print('Existing buckets:',response['Buckets'])
 
