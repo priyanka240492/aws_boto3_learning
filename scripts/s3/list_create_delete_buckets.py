@@ -3,8 +3,8 @@ import boto3
 # Initialize a AWS session using your credentials
 s3 = boto3.client('s3',
                   region_name='us-east-1',
-                  aws_access_key_id='AKIAQMMCKM6FXBARSXYE',
-                  aws_secret_access_key='WRYWKN1WAkIXhJVdpo5zeZIlUUU6tDP0xKx84cnc')
+                  aws_access_key_id=<ACCESS_KEY_ID,
+                  aws_secret_access_key=<SECRRET_ACCESS_KEY>)
 
 response = s3.list_buckets()
 print('Existing buckets:',response['Buckets'])
