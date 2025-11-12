@@ -1,0 +1,3 @@
+# To list IAM access key of given user
+aws iam list-access-keys --user-name <user_name>
+
